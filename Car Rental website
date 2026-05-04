@@ -1,0 +1,3 @@
+The Car Rental System is a web-based application designed to automate and manage the process of renting vehicles. The system allows customers to browse available cars, check rental prices, make bookings, and complete payments online. It also enables administrators to manage vehicle inventory, customer data, bookings, and billing efficiently.
+
+The main objective of this project is to provide a convenient, fast, and reliable platform for both customers and rental service providers. Users can register, log in, select vehicles based on their preferences, and reserve them for specific dates. The system ensures real-time availability tracking and prevents double bookings.
